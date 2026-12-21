@@ -1,0 +1,10 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: StreamingEstudo.Api/Dockerfile
+    ports:
+      - "5200:5200"
+    environment:
+      - Llm__Endereco=http://host.docker.internal:11434
+      - Llm__Modelo=phi3:mini

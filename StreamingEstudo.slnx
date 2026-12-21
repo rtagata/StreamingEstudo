@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StreamingEstudo.Api/StreamingEstudo.Api.csproj" />
+  <Project Path="StreamingEstudo.csproj" />
+</Solution>
